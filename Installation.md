@@ -1,4 +1,3 @@
-## Installation
 
 Every release provides various packages for different OS's, you can find them in the [Releases](https://github.com/RocketChat/Rocket.Chat.Electron/releases/latest) page.
 
