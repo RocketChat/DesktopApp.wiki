@@ -68,3 +68,32 @@ gcc-c++
 #### Windows 7
 On Windows 7 you may have to follow option 2 of the [node-gyp install guide](https://github.com/nodejs/node-gyp#installation) and install Visual Studio.
 Other solution is installing the [Windows Build Tools](https://www.npmjs.com/package/windows-build-tools) which can solve various issues with python, node-gyp and VS redistributable code.
+
+## Testing
+
+
+### Unit tests
+
+```
+yarn test
+```
+
+Using [electron-mocha](https://github.com/jprichardson/electron-mocha) test runner with the [chai](http://chaijs.com/api/assert/) assertion library. This task searches for all files in `src` directory which respect pattern `*.spec.js`.
+
+### End to end tests
+
+```
+yarn e2e
+```
+
+Using [mocha](https://mochajs.org/) test runner and [spectron](http://electron.atom.io/spectron/). This task searches for all files in `e2e` directory which respect pattern `*.e2e.js`.
+
+### Code coverage
+
+```
+yarn coverage
+```
+
+Using [istanbul](http://gotwarlost.github.io/istanbul/) code coverage tool.
+
+You can set the reporter(s) by setting `ISTANBUL_REPORTERS` environment variable (defaults to `text-summary` and `html`). The report directory can be set with `ISTANBUL_REPORT_DIR` (defaults to `coverage`).
